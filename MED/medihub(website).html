@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hospital Consultation Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🏥 MediFind Hospital Portal</h1>
+        <p>Select Best Doctors From Top Hospitals</p>
+    </header>
+
+    <section class="filter-section">
+
+        <select id="hospitalFilter" onchange="filterDoctors()">
+            <option value="All">All Hospitals</option>
+            <option value="City Care Hospital">City Care Hospital</option>
+            <option value="LifeLine Hospital">LifeLine Hospital</option>
+            <option value="Green Valley Hospital">Green Valley Hospital</option>
+        </select>
+
+        <select id="specialityFilter" onchange="filterDoctors()">
+            <option value="All">All Departments</option>
+            <option value="Cardiologist">Cardiologist</option>
+            <option value="Neurologist">Neurologist</option>
+            <option value="Dermatologist">Dermatologist</option>
+            <option value="General Physician">General Physician</option>
+        </select>
+
+    </section>
+
+    <section id="doctorContainer" class="doctor-container">
+
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

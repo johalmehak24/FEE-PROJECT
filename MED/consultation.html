@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Consultation</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadDoctorDetails()">
+
+  <nav>
+
+    <h1>MediCare Hub</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="consultation.html">Consultation</a></li>
+      <li><a href="treatment.html">Treatment</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+
+  </nav>
+
+  <section>
+
+    <h2>Doctor Consultation</h2>
+
+    <div class="consult-box">
+
+      <h3 id="doctorName"></h3>
+
+      <p id="doctorSpeciality"></p>
+      <p id="doctorContact"></p>
+      <p id="doctorEmail"></p>
+
+      <br>
+
+      <label>
+        <strong>Select Disease :</strong>
+      </label>
+
+      <select id="diseaseSelect">
+
+        <option>Fever</option>
+        <option>Heart Problem</option>
+        <option>Skin Allergy</option>
+        <option>Headache</option>
+
+      </select>
+
+      <br><br>
+
+      <button class="treatment-btn" onclick="goToTreatment()">
+        Treatment
+      </button>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>

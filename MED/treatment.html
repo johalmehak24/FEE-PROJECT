@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treatment</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body onload="loadTreatmentDetails()">
+
+  <nav>
+
+    <h1>MediCare Hub</h1>
+
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="doctors.html">Doctors</a></li>
+      <li><a href="consultation.html">Consultation</a></li>
+      <li><a href="treatment.html">Treatment</a></li>
+      <li><a href="about.html">About Us</a></li>
+    </ul>
+
+  </nav>
+
+  <section>
+
+    <h2>Treatment Details</h2>
+
+    <div class="treatment-box">
+
+      <div class="medicine-box">
+
+        <h3 id="diseaseName"></h3>
+
+        <p id="medicine"></p>
+        <p id="tests"></p>
+        <p id="precautions"></p>
+
+      </div>
+
+      <table>
+
+        <tr>
+          <th>Service</th>
+          <th>Estimated Cost</th>
+        </tr>
+
+        <tr>
+          <td>Doctor Consultation</td>
+          <td>₹700</td>
+        </tr>
+
+        <tr>
+          <td id="testCostName"></td>
+          <td>₹800</td>
+        </tr>
+
+        <tr>
+          <td>Medicines</td>
+          <td>₹500</td>
+        </tr>
+
+        <tr>
+          <th>Total</th>
+          <th id="totalCost"></th>
+        </tr>
+
+      </table>
+
+    </div>
+
+  </section>
+
+  <script src="script.js"></script>
+
+</body>
+</html>s

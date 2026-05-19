@@ -1,0 +1,5 @@
+#include<stdio.h>
+int main(){
+    c is the programming language.
+    c is one of my subject.
+}
